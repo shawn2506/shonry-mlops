@@ -46,7 +46,7 @@ jobs:
           ls -la artifacts
 
       - name: Upload the artifacts
-        uses: actions/updload-artifact@v4
+        uses: actions/upload-artifact@v4
         with:
           name: shonry-mlops-artifacts-${{ matrix.python }}-${{ github.run_id }}
           path: artifacts
